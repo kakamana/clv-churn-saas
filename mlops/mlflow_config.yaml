@@ -1,0 +1,6 @@
+experiment_name: "{{project_name}}"
+tracking_uri: "./mlruns"
+artifact_location: "./mlruns/artifacts"
+tags:
+  portfolio: "asad-mads"
+  category: "{{category}}"

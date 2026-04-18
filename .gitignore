@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Data & models (large / private)
+data/raw/
+data/processed/
+models/*.pkl
+models/*.pt
+models/*.joblib
+mlruns/
+
+# Node / Next.js
+node_modules/
+.next/
+.env.local
+.env.production
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Private content — Medium/LinkedIn/YouTube drafts, images, hashtags
+# Drive traffic to the published posts; don't mirror them in the public repo.
+content/
