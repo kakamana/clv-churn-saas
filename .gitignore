@@ -33,3 +33,6 @@ node_modules/
 # Private content — Medium/LinkedIn/YouTube drafts, images, hashtags
 # Drive traffic to the published posts; don't mirror them in the public repo.
 content/
+
+# Local session-resume prompt
+CLAUDE.md
